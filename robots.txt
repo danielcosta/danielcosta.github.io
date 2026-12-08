@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://danielcosta.info/sitemap.xml
