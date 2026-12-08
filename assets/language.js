@@ -1,5 +1,5 @@
 (() => {
-  const routes = new Map([["pt", "/"], ["en", "/en/"], ["es", "/es/"]]);
+  const routes = new Map([["en", "/"], ["pt", "/pt/"], ["es", "/es/"]]);
   const key = "preferred-language";
   const url = new URL(window.location.href);
   const pageLanguage = document.documentElement.lang.split("-")[0];
