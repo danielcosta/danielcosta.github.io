@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-130 -100 260 200" fill="none" stroke="#181817" stroke-width="1.6">
+  <path transform="translate(0 50)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 40)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 30)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 20)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 10)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 0)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 -10)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 -20)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 -30)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 -40)" d="M-100 0 0-46 100 0 0 46Z"/>
+  <path transform="translate(0 -50)" d="M-100 0 0-46 100 0 0 46Z"/>
+</svg>
