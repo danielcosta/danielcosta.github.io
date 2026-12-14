@@ -6,7 +6,7 @@
   <script src="/assets/language.js"></script>
   <title>Daniel Costa | Software Engineer in São Paulo, Brazil</title>
   <meta name="description" content="Daniel Costa is a software engineer and small business owner in São Paulo, Brazil. He works on web development, backend, and artificial intelligence at dancos.">
-  <meta name="theme-color" content="#f7f6f0">
+  <meta name="theme-color" content="#faf9f6">
   <link rel="canonical" href="https://danielcosta.info/">
   <link rel="alternate" hreflang="pt-BR" href="https://danielcosta.info/pt/">
   <link rel="alternate" hreflang="en" href="https://danielcosta.info/">
@@ -98,21 +98,21 @@
 }
   </script>
   <script src="/assets/matomo.js" defer></script>
+  <script src="/assets/figure.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header shell">
-    <a class="brand" href="/#top">
-      <span class="brand-mark" aria-hidden="true">dc.</span>
-      <span>danielcosta<span class="brand-domain">.info</span></span>
-    </a>
+    <a class="brand" aria-label="Daniel Costa" href="/#top">
+      <span aria-hidden="true">dc<span>.</span></span></a>
     <nav class="primary-navigation" aria-label="Main navigation">
       <ul class="site-nav">
-        <li><a href="#about">About</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="local" hidden>São Paulo <time></time></div>
     <nav class="language" aria-label="Language">
       <ul class="language-list">
         <li><a href="/pt/?lang=pt" lang="pt-BR" hreflang="pt-BR" aria-label="PT · Português">PT</a></li>
@@ -124,41 +124,75 @@
 
   <main id="main" tabindex="-1">
     <section class="hero shell" aria-labelledby="intro-heading">
-      <div class="hero-copy">
-        <p class="section-label hero-location"><span class="location-dot" aria-hidden="true"></span>São Paulo, Brazil</p>
-        <h1 id="intro-heading">Daniel <span>Costa</span></h1>
-        <p class="hero-role">Software engineer</p>
-        <p class="hero-description">I build software for the web, with a focus on backend development.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">See my work</a>
-          <a class="button button-secondary" href="https://github.com/danielcosta">GitHub</a>
+      <div class="intro">
+        <p class="label role">Software engineer</p>
+        <h1 id="intro-heading">Daniel Costa<span>.</span></h1>
+        <p class="description">I build web applications, backend systems and AI tools at <a href="https://dancos.com.br/">dancos</a>, my software company in São&nbsp;Paulo, Brazil.</p>
+        <div class="actions">
+          <a class="button" href="#work">View work <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a class="external" href="https://www.linkedin.com/in/danielalvescosta">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
         </div>
       </div>
-      <div class="portrait">
-        <div class="portrait-frame">
-          <img src="/assets/daniel-costa.webp" width="460" height="460" fetchpriority="high" alt="Portrait of Daniel Costa">
+      <figure>
+        <div class="art" aria-hidden="true">
+          <img src="/assets/figure-0.webp" width="560" height="440" alt="">
         </div>
-        <span class="portrait-marker" aria-hidden="true"></span>
+        <figcaption hidden>
+          <span aria-live="polite" data-forms="Trefoil,Wave,Orbit"></span>
+          <button type="button" title="Change shape" aria-label="Change shape"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 6h3c6 0 7 12 13 12h4m-4-4 4 4-4 4M2 18h3q3 0 5-4m4-5q2-3 4-3h4m-4-4 4 4-4 4"/></svg></button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="shell" aria-labelledby="work-heading">
+      <div class="heading">
+        <h2 id="work-heading">Selected work</h2>
+        <a class="external" href="https://github.com/danielcosta">More on GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </div>
+      <ul class="projects">
+          <li>
+            <a class="project" href="https://dancos.com.br/">
+              <div class="cover">
+                <span class="label">Company</span>
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                <img src="/assets/form-0.svg" width="260" height="200" alt="">
+              </div>
+              <h3>dancos</h3>
+              <p>Custom web applications, automation and AI for businesses.</p>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://github.com/danielcosta/phalcon-stub">
+              <div class="cover">
+                <span class="label">Developer tools</span>
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                <img src="/assets/form-1.svg" width="260" height="200" alt="">
+              </div>
+              <h3>Phalcon PHP Stubs</h3>
+              <p>PHP definitions that help editors autocomplete Phalcon classes and methods.</p>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://github.com/danielcosta/eloquent-uuid">
+              <div class="cover">
+                <span class="label">PHP library</span>
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                <img src="/assets/form-2.svg" width="260" height="200" alt="">
+              </div>
+              <h3>Eloquent UUID</h3>
+              <p>A base model for Laravel projects that use UUIDs as primary keys.</p>
+            </a>
+          </li>
+      </ul>
     </section>
 
     <section id="about" class="about shell" aria-labelledby="about-heading">
       <h2 id="about-heading">About me</h2>
+      <img src="/assets/daniel-costa.webp" width="460" height="460" loading="lazy" alt="Portrait of Daniel Costa">
       <div>
-        <p class="about-lead">I&#x27;m a software engineer and small business owner in São Paulo, Brazil. My work at dancos spans web development, backend, and artificial intelligence (AI).</p>
-        <p class="about-note">My experience spans <strong>e-commerce</strong>, <strong>pharmaceuticals</strong>, <strong>fintech</strong>, and <strong>cloud computing</strong>.</p>
-        <p class="about-note">On GitHub, I share code, libraries, and technical notes.</p>
+        <p class="about-lead">My work has taken me from e-commerce and pharmaceuticals to fintech and cloud computing.</p>
+        <p class="about-note">Some of the tools I build for my own projects end up on GitHub, where I also share code and technical notes.</p>
         <ul class="topics"><li>Web development</li><li>Backend</li><li>AI</li></ul>
-      </div>
-    </section>
-
-    <section id="work" class="work" aria-labelledby="work-heading">
-      <div class="shell work-layout">
-        <h2 id="work-heading">Work at dancos</h2>
-        <div class="work-detail">
-          <p>dancos builds custom software and works on web systems architecture, automation, and artificial intelligence.</p>
-          <a class="text-link" href="https://dancos.com.br/">Explore dancos</a>
-        </div>
       </div>
     </section>
 
@@ -166,7 +200,7 @@
       <h2 id="contact-heading">Let&#x27;s talk</h2>
       <div>
         <p>Find me on LinkedIn to talk about web development, backend, or my work at dancos.</p>
-        <a class="button button-primary" href="https://www.linkedin.com/in/danielalvescosta">Connect on LinkedIn</a>
+        <a class="button" href="https://www.linkedin.com/in/danielalvescosta">Connect on LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </div>
     </section>
   </main>
